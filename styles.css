@@ -291,7 +291,17 @@ a{
     display: block;
   }
 }
+  .search {
+    margin-left: auto;
+  }
 
+  .actions {
+    margin-left: 0;
+  }
+
+  .menu ul {
+    margin-left: 0;
+  }
 /* ----- Tablet ----- */
 @media (max-width: 900px) {
   .hero {
